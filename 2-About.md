@@ -1,4 +1,3 @@
-## About HUMAN Protocol
 HUMAN Protocol is an open-source, Web3, community-driven project that operates on multiple layer 1 and 2 blockchains. With its unique approach to harnessing human wisdom at scale, HUMAN Protocol offers a range of value propositions for different stakeholders, including developers, organizations, and workers.
 
 ## For Developers
