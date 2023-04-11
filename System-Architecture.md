@@ -1,4 +1,3 @@
-## System Architecture
 The system architecture of HUMAN is divided into two layers; the Routing layer and the Execution layer. The Routing Layer is an entry point into the protocol and is responsible for ensuring that jobs are routed to the chain that provides the best execution terms (e.g lowest tx cost, number of tx's per block etc).  It is also responsible for enforcing the staking and slashing rules, which incentivize network actors to behave honestly.  All network participants must stake to the staking contract before they are allowed to launch jobs into the network.  The Execution layer is responsible for executing jobs and verifying that they were completed correctly. 
 
 ## Routing Layer
