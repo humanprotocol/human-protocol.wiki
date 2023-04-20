@@ -1,4 +1,4 @@
-Glossary
+
 Below are some commonly used terms in HUMAN protocol.
 
 Task  - The smallest unit of work, e.g A single image bounding box
